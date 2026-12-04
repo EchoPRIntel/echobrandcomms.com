@@ -1035,3 +1035,4 @@ body.menu-open .nav { color: var(--paper); background: transparent; box-shadow: 
 @media (prefers-reduced-motion: reduce) { .page-hero .ghost circle, .cta-band .rings circle { translate: none; } }
 @media (min-width: 961px) { .stats--hero3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .cov-track .cov-card { min-height: 190px; } .cov-track .cov-card h3 { margin-top: auto; font-size: clamp(26px, 2.4vw, 34px); }
+@media (min-width: 1101px) { .awards-band .badges--left { grid-template-columns: repeat(9, minmax(0, 1fr)); } }
