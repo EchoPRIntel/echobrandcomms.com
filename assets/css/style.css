@@ -1039,3 +1039,4 @@ body.menu-open .nav { color: var(--paper); background: transparent; box-shadow: 
 .quote--wide { grid-column: 1 / -1; } .quote--wide blockquote { max-width: 46em; }
 @media (min-width: 1101px) { .rv-kpis { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
 @media (min-width: 1101px) { .rv-kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); } } @media (min-width: 561px) and (max-width: 1100px) { .rv-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } .rv-kpis > div:nth-child(3) { border-left: 0; padding-left: 0; } .rv-kpis > div:nth-child(4) { border-left: 1px solid var(--line-light); padding-left: clamp(12px, 1.4vw, 20px); } }
+.vs--solo { grid-template-columns: minmax(0, 1fr); max-width: 520px; }
